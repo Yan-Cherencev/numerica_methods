@@ -1,0 +1,6 @@
+out/
+vcpkg_installed/
+.vs/
+imgui.ini
+*.exe
+!bin/*.exe

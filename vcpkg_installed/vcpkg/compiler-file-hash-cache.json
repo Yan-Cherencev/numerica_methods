@@ -1,0 +1,14 @@
+{
+  "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe" : 
+  {
+    "hash" : "a75d096fe6b942523882f1df1cbef9389bae338f",
+    "size" : 677776,
+    "timestamp" : 1789999922
+  },
+  "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/cl.exe" : 
+  {
+    "hash" : "116a9b97ef4b00ac7b52c4e9709242eb7b0147e3",
+    "size" : 677736,
+    "timestamp" : 1789999923
+  }
+}

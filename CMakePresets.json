@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "win32-vcpkg",
+      "displayName": "Win32 + vcpkg",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "Win32",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": {
+		"type": "FILEPATH",
+  		"value": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake"
+		},
+        "VCPKG_TARGET_TRIPLET": "x86-windows"
+      }
+    }
+  ]
+}

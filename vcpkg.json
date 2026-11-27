@@ -1,0 +1,42 @@
+{
+  "name": "numerical-methods-lab",
+  "version-string": "1.0.0",
+  "builtin-baseline": "e456309491fd875487bf02b8a0dca76c1b1b00cc",
+  "dependencies": [
+    "eigen3",
+    "imgui",
+    "imgui-sfml",
+    "implot",
+    {
+      "name": "sfml",
+      "features": [
+        "graphics",
+        "window"
+      ]
+    }
+  ],
+  "overrides": [
+    {
+      "name": "sfml",
+      "version": "2.6.2"
+    },
+    {
+      "name": "imgui",
+      "version": "1.91.9"
+    },
+    {
+      "name": "imgui-sfml",
+      "version": "2.6",
+      "port-version": 1
+    },
+    {
+      "name": "implot",
+      "version": "1.0"
+    },
+    {
+      "name": "eigen3",
+      "version": "5.0.1"
+    }
+    ]
+	
+}
