@@ -1,0 +1,20 @@
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "NumericalLab.exe (Debug\\NumericalLab.exe)",
+      "name": "NumericalLab.exe (Debug\\NumericalLab.exe)",
+      "currentDir": "${workspaceRoot}\\src"
+    },
+    {
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "SystemLab.exe (Debug\\SystemLab.exe)",
+      "name": "SystemLab.exe (Debug\\SystemLab.exe)",
+      "currentDir": "${workspaceRoot}\\src"
+    }
+  ]
+}

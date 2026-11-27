@@ -247,10 +247,10 @@ class root_scaner {
 public:
 	root_scaner(bisection bis, newton newt) : bis(bis), newt(newt) {};
 
-	//возможно unorderet_set будет пизже, ибо так можно сразу от дубликатов избавиться
+	
 	template<typename T>
 	std::vector<scan_result> scan_bisection(const T &f,double mu, double a, double b, double grid_step) {
-		//ещё хочется чуть-чуть выебнутся, когда мы нашли уже подходящею пару точек, между которыми функция меняет знак, то можно в отдельный поток запускать бисекцию на этом отрезке
+		
 		
 		if (grid_step <= 0) {
 			return {};

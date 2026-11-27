@@ -334,7 +334,7 @@ int main(int argc, char* argv[]) {
 			std::cout << "  log x0 = (" << x0.transpose() << ") -> " << res.res << "\n";
 		}
 	}
-
+	system("pause");
 	return 0;
 }
 
